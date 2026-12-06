@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+FuelConsumption.csv
+best_fuel_model.pkl
